@@ -250,7 +250,7 @@ const SaleSection = () => {
               De R$: <s>49.498,00</s> por
             </span>
             <span className="text-black text-4xl font-semibold">
-              R$ 24.749,00
+              R$ 29.997.90
             </span>
             <a href="https://pay.cakto.com.br/AsDRWCF" target="_blank">
               <Button className="text-white mt-4 mb-2 p-6 rounded-none w-full bg-blue-800 hover:bg-blue-700">
