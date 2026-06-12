@@ -247,7 +247,7 @@ const SaleSection = () => {
           </ul>
           <div className="flex flex-col">
             <span className="text-gray-500 text-sm">
-              De R$: <s>100.000,00</s> por
+              De R$: <s>100.000,00</s>  por
             </span>
             <span className="text-black text-4xl font-semibold">
               R$ 49.999,00
