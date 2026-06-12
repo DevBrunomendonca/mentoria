@@ -229,7 +229,7 @@ const SaleSection = () => {
             50% OFF
           </span>
           <h3 className="text-black text-2xl font-medium md:text-3xl">
-            Oferta Especial 2025
+            Oferta Especial 2026
           </h3>
           <ul className="space-y-3">
             <li className="flex text-gray-500 gap-1 items-center">
@@ -247,10 +247,10 @@ const SaleSection = () => {
           </ul>
           <div className="flex flex-col">
             <span className="text-gray-500 text-sm">
-              De R$: <s>49.498,00</s> por
+              De R$: <s>100.000,00</s> por
             </span>
             <span className="text-black text-4xl font-semibold">
-              R$ 29.997.90
+              R$ 49.999,00
             </span>
             <a href="https://pay.cakto.com.br/AsDRWCF" target="_blank">
               <Button className="text-white mt-4 mb-2 p-6 rounded-none w-full bg-blue-800 hover:bg-blue-700">
